@@ -1,0 +1,7 @@
+{
+  "inherits": ["wasi"],
+  "ldflags": [
+    "--initial-memory=2097152",
+    "--max-memory=16777216"
+  ]
+}
